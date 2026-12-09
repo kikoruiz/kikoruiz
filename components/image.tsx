@@ -88,9 +88,13 @@ function Image(
   }
 
   // The fade is the only transition on the photo, and where it ends is what the
-  // photo is now: shown after a fade-in, hidden after a fade-out.
+  // photo is now: shown after a fade-in, hidden after a fade-out. One that is
+  // cancelled, because the tile got hidden halfway, jumps to that same end, so
+  // it counts as finished too and the placeholder does not outstay it. The
+  // property is read from the native event because React only gives the end of
+  // a transition its own event type, and the cancelled one has no property.
   function handleTransitionEnd(event: TransitionEvent<HTMLImageElement>) {
-    if (event.propertyName === 'opacity') setHasFadedIn(isShown)
+    if (event.nativeEvent.propertyName === 'opacity') setHasFadedIn(isShown)
   }
 
   // The link points at the picture's own page so crawlers get a real URL, while
@@ -140,6 +144,7 @@ function Image(
         loading={isLazy && !needsPreload ? 'lazy' : 'eager'}
         onLoad={handleImageLoad}
         onTransitionEnd={handleTransitionEnd}
+        onTransitionCancel={handleTransitionEnd}
         sizes={sizes}
         fill
       />
