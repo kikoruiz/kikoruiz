@@ -1,5 +1,47 @@
+const isDev = process.env.NODE_ENV !== 'production'
+
+// Everything the site loads from outside its own origin: Google Analytics
+// (script, beacons and pixel) and the OpenStreetMap tiles of the map. Stripe is
+// absent on purpose, since the checkout is a plain redirect to its hosted page.
+// Pages Router has no per-request nonce without giving up static pages, so
+// there is no inline script to allow either: the data blocks (`__NEXT_DATA__`,
+// JSON-LD) are not executed, and the dev server alone needs `eval` and its
+// websocket for fast refresh.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  `script-src 'self' https://*.googletagmanager.com${isDev ? " 'unsafe-eval'" : ''}`,
+  // React renders `style` attributes into the HTML, which only `unsafe-inline`
+  // allows, and Leaflet positions the map with them.
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https://*.tile.openstreetmap.org https://*.google-analytics.com https://*.googletagmanager.com",
+  "font-src 'self' data:",
+  `connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com${isDev ? ' ws:' : ''}`,
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+  'upgrade-insecure-requests'
+].join('; ')
+
+const securityHeaders = [
+  {key: 'Content-Security-Policy', value: contentSecurityPolicy},
+  {key: 'X-Content-Type-Options', value: 'nosniff'},
+  // Superseded by `frame-ancestors`, kept for the browsers that only read this.
+  {key: 'X-Frame-Options', value: 'DENY'},
+  {key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin'},
+  {
+    key: 'Permissions-Policy',
+    value:
+      'accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()'
+  }
+]
+
 const http = {
   headers: [
+    {
+      source: '/:path*',
+      headers: securityHeaders
+    },
     {
       source: '/:path*',
       has: [

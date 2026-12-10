@@ -10,6 +10,7 @@ const nextConfig = withBundleAnalyzer({
   withPlaiceholder(
     nextTranslate({
       reactStrictMode: true,
+      poweredByHeader: false,
       serverExternalPackages: ['sharp', 'fast-average-color-node'],
       // Without this the client bundle has no `ORIGIN`, so anything built with
       // `getAbsoluteUrl` resolves to a different host than the server did and
