@@ -56,6 +56,8 @@ function mount(initialProps: Partial<ImageProps> = {}) {
   return {
     render,
     getPhoto: () => container.querySelector('img'),
+    getPlaceholder: () =>
+      container.querySelector<HTMLElement>('div[aria-hidden]'),
     isPlaceholderGone: () =>
       container.querySelector('div[aria-hidden]').classList.contains('hidden'),
     fire: (event: Event) =>
@@ -90,6 +92,14 @@ describe('Image placeholder', () => {
     image.fire(transition('transitionend', 'opacity'))
 
     expect(image.isPlaceholderGone()).toBe(true)
+    image.unmount()
+  })
+
+  it('is not given a layer of its own, which WebKit leaves unpainted inside CSS columns', () => {
+    const image = mount()
+
+    expect(image.getPlaceholder().style.backgroundColor).toBe('red')
+    expect(image.getPlaceholder().style.transform).toBe('')
     image.unmount()
   })
 

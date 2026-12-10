@@ -128,10 +128,10 @@ function Image(
         className={`absolute inset-0 -z-10 h-full w-full ${
           isFullSize ? 'blur-3xl' : 'blur-2xl'
         }${hasFadedIn && !isHidden ? ' hidden' : ''}${isFullRounded ? ' rounded-full' : ''}`}
-        style={{
-          ...fallbackStyle,
-          transform: 'translate3d(0, 0, 0)'
-        }}
+        // No `transform: translate3d(0, 0, 0)` here to force a layer: WebKit
+        // does not paint a layer of its own inside CSS columns past the first,
+        // which left every placeholder outside the first column as an empty gap.
+        style={fallbackStyle as CSSProperties}
       />
 
       <NextImage
