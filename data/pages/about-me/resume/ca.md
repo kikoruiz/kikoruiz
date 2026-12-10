@@ -5,7 +5,7 @@ jobTitle: Staff Front-End Engineer
 
 Sóc un **enginyer front-end** amb àmplia experiència en la creació d'aplicacions web escalables i mantenibles, així com en el disseny d'interfícies _user centric_. Al llarg dels anys, he assumit rols amb més responsabilitat i actualment sóc **Staff Front-End Engineer** a **Coches.net Group**, on forme part d'un equip transversal que unifica i actualitza el stack tecnològic de la companyia i garanteix l'alineació en decisions tècniques clau. El meu principal enfocament està en optimitzar els fluxos de treball i assegurar pràctiques consistents en tota l'organització.
 
-En este paper, lidere la unificació del stack front-end, amb la migració del monorepo de Coches.net i Motos.net a **Vite** i **React Router 7** com a principal fita, i definisc com s'usa la **intel·ligència artificial** en el dia a dia del desenvolupament. Avalue la incorporació de nous llenguatges i tecnologies, dinamitze la comunitat tècnica, coordine grans projectes tecnològics juntament amb altres disciplines i participe en el procés de _hiring_. A més, prioritze l'**observabilitat**, assegurant que els nostres sistemes oferisquen una visió clara del rendiment i la fiabilitat, donant suport al mateix temps al desenvolupament d'eines compartides com el [sistema de disseny SUI Components](https://github.com/SUI-Components/sui-components) i el [set d'eines SUI](https://github.com/SUI-Components/sui).
+En este paper, lidere la unificació del stack front-end, amb la migració del monorepo de Coches.net i Motos.net a **Vite** i **React Router 7** com a principal fita, i definisc com s'usa la **intel·ligència artificial** en el dia a dia del desenvolupament. Avalue la incorporació de nous llenguatges i tecnologies, dinamitze la comunitat tècnica, coordine grans projectes tecnològics juntament amb altres disciplines i participe en el procés de _hiring_. Faig servir **Claude Code** a diari en planificació, implementació, revisió i anàlisi de dades, i mantinc al repositori les regles, _skills_ i _hooks_ que codifiquen les convencions de l'stack i protegeixen les rutes crítiques. A més, prioritze l'**observabilitat**, assegurant que els nostres sistemes oferisquen una visió clara del rendiment i la fiabilitat, donant suport al mateix temps al desenvolupament d'eines compartides com el [sistema de disseny SUI Components](https://github.com/SUI-Components/sui-components) i el [set d'eines SUI](https://github.com/SUI-Components/sui).
 
 ## Experiència professional
 
@@ -15,11 +15,15 @@ Novembre 2024 - Actualitat
 
 #### Staff Front-End Engineer
 
-- Lidere la unificació i actualització del stack front-end de Coches.net i Motos.net: migració del monorepo (més de 500 paquets de components) a **Vite** i **React Router 7** amb renderitzat en servidor, amb un panell de seguiment per a mesurar l'avanç.
-- Definisc i promocione l'ús estandarditzat de la **IA** en el desenvolupament, amb regles, _skills_ i bones pràctiques compartides per tots els equips.
+- Lidere la unificació i actualització del stack front-end de Coches.net i Motos.net: migració del monorepo (més de 500 paquets de components) a **Vite** i **React Router 7** amb renderitzat en servidor. Les migracions de Milanuncios i PRO estan en curs, amb un panell de seguiment per a mesurar l'avanç.
+- Definisc i promocione l'ús estandarditzat de la **IA** en el desenvolupament: `CLAUDE.md`, regles, _skills_ i _hooks_ versionats al repositori, que codifiquen les convencions de l'stack, protegeixen les rutes crítiques i guien tasques repetitives com la revisió de PRs o els _hotfix_ de SSR.
+- Faig servir **Claude Code** amb servidors MCP de GA4 i Segment per a analitzar dades de producte i portar les conclusions a l'equip.
 - Avalue l'adopció de nous llenguatges i tecnologies i acompanye els equips en la seua incorporació al stack.
 - Impulse els paquets compartits (eines d'empaquetat, _tracking_, consentiment i publicitat) i millore la integració i el desplegament continus (GitHub Actions, contenidors, Kubernetes) i l'observabilitat amb Datadog.
+- Contribuïsc al paquet sui-segment-wrapper del set d'eines SUI, amb la integració de GA4 i la gestió de sessions i campanyes.
+- Renove el _fitness board_ de Datadog per a 40 repositoris de front-end, amb mètriques DORA, CI/CD i _Core Web Vitals_, i amb informació sobre els desplegaments assistits per IA. Vaig analitzar el camí crític del CI, que tardava 44 minuts de mitjana a la branca principal, i vaig proposar els canvis per a reduir-lo.
 - Lidere grans projectes tecnològics que impliquen altres disciplines, des de la planificació fins al lliurament.
+- Redacte i mantinc els acords i guies de front-end de la companyia, amb el pla per a eliminar Sass i la deprecació de les eines SUI substituïdes per l'stack actual.
 - Dinamitze la comunitat tècnica i fomente l'intercanvi de coneixements entre equips.
 - Participe en el procés de _hiring_, dissenyant les proves tècniques i els criteris d'avaluació de les entrevistes.
 
@@ -128,7 +132,6 @@ Abril 2008 - Abril 2009
 - TDD
 - Git
 - GitHub Actions
-- Travis
 - Docker
 - Kubernetes
 - AWS
@@ -137,6 +140,11 @@ Abril 2008 - Abril 2009
 - Scrum
 - Datadog
 - IA aplicada al desenvolupament
+- Claude Code
+- Segment
+- GA4
+- Core Web Vitals
+- DORA
 
 ## Idiomes
 

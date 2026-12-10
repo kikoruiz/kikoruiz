@@ -5,7 +5,7 @@ jobTitle: Staff Front-End Engineer
 
 I'm a **Front-End Engineer** with extensive experience in building scalable, maintainable web applications and designing user-centric interfaces. Over the years, I've taken on roles with increasing responsibility, currently serving as a **Staff Front-End Engineer** at **Coches.net Group**, where I'm part of a cross-functional team that unifies and updates the company's tech stack and ensures alignment on key technical decisions. My focus is on optimizing workflows and ensuring consistent practices across the organization.
 
-In this role, I lead the unification of the front-end stack, with the migration of the Coches.net and Motos.net monorepo to **Vite** and **React Router 7** as the main milestone, and I define how **artificial intelligence** is used in everyday development. I assess new languages and technologies, foster the technical community, coordinate large tech projects alongside other disciplines and take part in the _hiring_ process. Additionally, I prioritize **observability**, ensuring our systems provide clear insights into performance and reliability, while supporting the development of shared tools like the [SUI Components design system](https://github.com/SUI-Components/sui-components) and the [SUI toolkit](https://github.com/SUI-Components/sui).
+In this role, I lead the unification of the front-end stack, with the migration of the Coches.net and Motos.net monorepo to **Vite** and **React Router 7** as the main milestone, and I define how **artificial intelligence** is used in everyday development. I assess new languages and technologies, foster the technical community, coordinate large tech projects alongside other disciplines and take part in the _hiring_ process. I use **Claude Code** daily for planning, implementation, review and data analysis, and I maintain the rules, skills and hooks in the repository that encode the stack's conventions and protect critical paths. Additionally, I prioritize **observability**, ensuring our systems provide clear insights into performance and reliability, while supporting the development of shared tools like the [SUI Components design system](https://github.com/SUI-Components/sui-components) and the [SUI toolkit](https://github.com/SUI-Components/sui).
 
 ## Work experience
 
@@ -15,11 +15,15 @@ November 2024 - Present
 
 #### Staff Front-End Engineer
 
-- Leading the unification and modernization of the Coches.net and Motos.net front-end stack: migrating the monorepo (500+ component packages) to **Vite** and **React Router 7** with server-side rendering, with a tracking dashboard to measure progress.
-- Defining and promoting the standardized use of **AI** in development, with rules, skills and best practices shared by all teams.
+- Leading the unification and modernization of the Coches.net and Motos.net front-end stack: migrating the monorepo (500+ component packages) to **Vite** and **React Router 7** with server-side rendering. Milanuncios and PRO migrations are in progress, with a tracking dashboard to measure progress.
+- Defining and promoting the standardized use of **AI** in development: `CLAUDE.md`, rules, skills and hooks versioned in the repository, encoding the stack's conventions, protecting critical paths and guiding repetitive tasks such as PR reviews or SSR hotfixes.
+- Using **Claude Code** with GA4 and Segment MCP servers to analyze product data and bring the findings to the team.
 - Assessing the adoption of new languages and technologies and supporting teams as they bring them into the stack.
 - Driving the shared packages (bundling tools, tracking, consent and advertising) and improving continuous integration and deployment (GitHub Actions, containers, Kubernetes) and observability with Datadog.
+- Contributing to the sui-segment-wrapper package of the SUI toolkit, with GA4 integration and session and campaign handling.
+- Renewed the Datadog _fitness board_ for 40 front-end repositories, with DORA, CI/CD and _Core Web Vitals_ metrics and visibility into AI-assisted deployments. Analyzed the CI critical path, which averaged 44 minutes on the main branch, and proposed the changes to shorten it.
 - Leading large tech projects that involve other disciplines, from planning through delivery.
+- Writing and maintaining the company's front-end agreements and guidelines, including the plan to remove Sass and the deprecation of the SUI tools replaced by the current stack.
 - Fostering the technical community and knowledge sharing across teams.
 - Taking part in the _hiring_ process, designing the technical exercises and the evaluation criteria for interviews.
 
@@ -130,7 +134,6 @@ April 2008 - April 2009
 - Pact (contract testing)
 - Git
 - GitHub Actions
-- Travis
 - Docker
 - Kubernetes
 - AWS
@@ -140,6 +143,11 @@ April 2008 - April 2009
 - Scrum
 - Datadog
 - AI-assisted development
+- Claude Code
+- Segment
+- GA4
+- Core Web Vitals
+- DORA
 
 ## Languages
 
